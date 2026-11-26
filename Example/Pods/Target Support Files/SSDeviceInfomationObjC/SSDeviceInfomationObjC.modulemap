@@ -1,0 +1,6 @@
+framework module SSDeviceInfomationObjC {
+  umbrella header "SSDeviceInfomationObjC-umbrella.h"
+
+  export *
+  module * { export * }
+}

@@ -1,0 +1,6 @@
+framework module Pods_SSDeviceInfomationObjC_Example {
+  umbrella header "Pods-SSDeviceInfomationObjC_Example-umbrella.h"
+
+  export *
+  module * { export * }
+}

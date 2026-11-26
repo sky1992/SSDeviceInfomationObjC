@@ -1,0 +1,16 @@
+PODS:
+  - SSDeviceInfomationObjC (0.1.0)
+
+DEPENDENCIES:
+  - SSDeviceInfomationObjC (from `../`)
+
+EXTERNAL SOURCES:
+  SSDeviceInfomationObjC:
+    :path: "../"
+
+SPEC CHECKSUMS:
+  SSDeviceInfomationObjC: 288e6d9684e94428d6a29234222806fd089c5ece
+
+PODFILE CHECKSUM: caae253eedae7adca19470e3c98ccab54f39df2c
+
+COCOAPODS: 1.16.2
